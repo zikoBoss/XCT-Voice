@@ -1,5 +1,24 @@
 # XCT Voice
 
+<p align="center">
+  <a href="https://github.com/zikoBoss/XCT-Voice/releases/tag/v1.7.0"><img src="https://img.shields.io/badge/Download-XCT--Voice--v1.7.0-2ea44f?style=for-the-badge" alt="Download XCT Voice v1.7.0"></a>
+  <a href="https://xct.codes"><img src="https://img.shields.io/badge/XCT-xct.codes-111827?style=for-the-badge" alt="xct.codes"></a>
+  <a href="https://www.zikoboss.me"><img src="https://img.shields.io/badge/ziko-www.zikoboss.me-7c3aed?style=for-the-badge" alt="zikoboss.me"></a>
+  <a href="https://t.me/FZiko"><img src="https://img.shields.io/badge/Telegram-@FZiko-229ED9?style=for-the-badge" alt="Telegram @FZiko"></a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,android,gradle" alt="Java, Python, Android, Gradle" height="48">
+</p>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40">
+  <img src="https://cdn.simpleicons.org/android" alt="Android" width="40" height="40">
+  <img src="https://cdn.simpleicons.org/openjdk" alt="OpenJDK" width="40" height="40">
+</p>
+
+<p align="center"><b>Java · Python (Chaquopy) · Android SDK 34 · Gradle / AGP 8.5.2 · Opus audio</b></p>
+
 Team voice and chat for the Free Fire lobby — hear your squad, talk back, read
 team chat with player names, and play music into team voice. Each user signs in
 with their own guest account, saved encrypted on their phone (Android Keystore).
@@ -11,6 +30,30 @@ proxy. The bot core is embedded on-device with Chaquopy.
 > study it, but you may not copy, redistribute, modify, or publish derivative
 > works without written permission. This repository exists to prove authorship
 > and prior publication of **XCT Voice v1.7.0** (December 2026).
+
+## Download (official APK)
+
+| Source | Link |
+|---|---|
+| GitHub Release (this repo) | [XCT-Voice-v17.apk — v1.7.0](https://github.com/zikoBoss/XCT-Voice/releases/tag/v1.7.0) |
+| XCT tools board | [xct.codes — XCT VOICE](https://xct.codes/tool/9) |
+| Direct APK mirror | [xct.codes/uploads/XCT-Voice-v17.apk](https://xct.codes/uploads/XCT-Voice-v17.apk) |
+
+- **Package:** `codes.xct.voice` · **versionCode:** 17 · **versionName:** 1.7.0 · **ABI:** `arm64-v8a`
+- **File SHA-256:** `ba18e6b63ef17e22066847c7cea4ea528dd86c39777aeebe314e8ff010f4a5c1`
+- **Signing certificate SHA-256:** `3b9f24ced842025d1ed5d3d162387471afd7a29ab6933c34780dbac4e7774607` (author release key, APK v2 — not the Android debug key)
+
+> Only install APKs from this repository, [xct.codes](https://xct.codes), or the author. Modified copies are blocked by the app's anti-tamper checks.
+
+## XCT links
+
+| Site | URL |
+|---|---|
+| XCT tools board | [https://xct.codes](https://xct.codes) |
+| XCT Voice page | [https://xct.codes/tool/9](https://xct.codes/tool/9) |
+| Author (ziko) | [https://www.zikoboss.me](https://www.zikoboss.me) |
+| Telegram (author) | [@FZiko](https://t.me/FZiko) |
+| Telegram (XCT team) | [@XcT_v_TeaM](https://t.me/XcT_v_TeaM) |
 
 ## Features
 
@@ -139,7 +182,7 @@ types (`dataSync|microphone`), `POST_NOTIFICATIONS`, `SYSTEM_ALERT_WINDOW`
 
 ## Author
 
-by **ziko · Boss · XCT** — Telegram [@FZiko](https://t.me/FZiko)
+by **ziko · Boss · XCT** — [www.zikoboss.me](https://www.zikoboss.me) · [xct.codes](https://xct.codes) · Telegram [@FZiko](https://t.me/FZiko)
 
 ## License
 
