@@ -165,6 +165,35 @@ export XCT_KEY_PASS='***'
 Never commit `*.keystore`, `*.jks`, `local.properties`, or `.env` files —
 they are covered by `.gitignore`.
 
+## FAQ
+
+**Q: The repo is missing `_coreblob.py` — is the source incomplete / broken?**
+
+A: No — it is **intentionally** incomplete, by design. `_coreblob.py` is the
+encrypted bot core. Publishing it together with its two key halves would let
+anyone decrypt it and steal the core, which is exactly what this repository
+exists to prevent. The file, both key halves (`Vault.coreKey()` and
+`xctcore._B`), the real proxy endpoint, and the signing-certificate hash stay
+in the author's private build tree and are never published. A public build
+therefore compiles the full UI but refuses to load a core
+(`bot core not included in this public build`) — use the official signed APK
+from [Releases](https://github.com/zikoBoss/XCT-Voice/releases/tag/v1.7.0) or
+[xct.codes](https://xct.codes/tool/9) instead.
+
+**Q: Can I fork this and build my own working version?**
+
+A: You may read and study the code (see [LICENSE](LICENSE)), but copying,
+redistributing, or building derivative works requires the author's written
+permission. In practice a fork also cannot become a working copy without the
+private core and keys above — and any re-signed modified copy is blocked by
+`Guard`'s signing-certificate check.
+
+**Q: Where do I get the app?**
+
+A: Only from the official sources linked in [Download](#download-official-apk)
+above. If an APK claiming to be XCT Voice comes from anywhere else, it is not
+the author's build.
+
 ## Permissions
 
 `RECORD_AUDIO`, `INTERNET`, media-read (music files), foreground-service
