@@ -1,0 +1,50 @@
+plugins {
+    id "com.android.application"
+    id "com.chaquo.python"
+}
+android {
+    namespace "codes.xct.voice"
+    compileSdk 34
+    defaultConfig {
+        applicationId "codes.xct.voice"
+        minSdk 26
+        targetSdk 34
+        versionCode 17
+        versionName "1.7.0"
+        ndk { abiFilters "arm64-v8a" }
+        python {
+            version "3.11"
+            buildPython "/data/home/.local/share/uv/python/cpython-3.11-linux-x86_64-gnu/bin/python3.11"
+            pip {
+                install "flask"
+                install "httpx"
+                install "pycryptodome"
+                install "protobuf"
+                install "protobuf-decoder"
+                install "aiohttp"
+                install "yt-dlp"
+            }
+        }
+    }
+    signingConfigs {
+        release {
+            // Secrets come from environment only (never committed):
+            // XCT_KS_FILE, XCT_KS_PASS, XCT_KEY_ALIAS, XCT_KEY_PASS
+            storeFile System.getenv("XCT_KS_FILE") ? file(System.getenv("XCT_KS_FILE")) : null
+            storePassword System.getenv("XCT_KS_PASS")
+            keyAlias System.getenv("XCT_KEY_ALIAS")
+            keyPassword System.getenv("XCT_KEY_PASS")
+        }
+    }
+    buildTypes {
+        release {
+            // Hardening: R8 obfuscation + resource shrinking, signed with
+            // ziko's keystore; Guard cert hash set via tools/set_cert.py.
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+            signingConfig signingConfigs.release
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

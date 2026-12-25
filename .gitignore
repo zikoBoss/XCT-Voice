@@ -1,0 +1,45 @@
+# Secrets — never commit (signing, keys, env)
+*.keystore
+*.jks
+*.key
+local.properties
+.env
+.env.*
+!*.example
+keystore.properties
+secrets.*
+*secret*
+!**/network_security_config.xml
+
+# Private hardening material (encrypted core + key halves + tools)
+_coreblob.py
+_coreblob*.py
+tools/
+core/
+botcore.py
+gen_hardening.py
+set_cert.py
+
+# Android / Gradle build output
+.gradle/
+build/
+app/build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+mapping.txt
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python (Chaquopy host-side caches)
+__pycache__/
+*.pyc
+.pytest_cache/

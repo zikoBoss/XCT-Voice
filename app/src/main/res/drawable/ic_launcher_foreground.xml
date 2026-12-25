@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- sound arcs -->
+    <path android:strokeColor="#E52B3A" android:strokeWidth="4.5"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M30,38 a30,30 0 0,0 0,32"/>
+    <path android:strokeColor="#E52B3A" android:strokeWidth="4.5"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M78,38 a30,30 0 0,1 0,32"/>
+    <!-- mic capsule -->
+    <path android:fillColor="#E52B3A"
+        android:pathData="M54,24 a10,10 0 0,1 10,10 L64,52 a10,10 0 0,1 -20,0 L44,34 a10,10 0 0,1 10,-10 Z"/>
+    <!-- capsule slots -->
+    <path android:strokeColor="#000000" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M49,36 L59,36 M49,44 L59,44"/>
+    <!-- stand -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M38,50 a16,16 0 0,0 32,0 M54,66 L54,78 M42,82 L66,82"/>
+</vector>
